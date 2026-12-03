@@ -24,11 +24,17 @@ dependencies = [
     # Gunakan chroma-hnswlib karena menyediakan prebuilt binary wheel untuk Windows (tanpa butuh compiler MSVC C++).
     # Di kode Python tetap di-import sebagai: `import hnswlib`
     "chroma-hnswlib",
+    # Framework deep learning (TensorFlow + Keras API) mulai JS13 (ANN) dan JS14 (CNN)
+    "tensorflow",
     "ipykernel",
 ]
 
 [project.optional-dependencies]
-dev = []
+dev = [
+    # Utilitas eksekusi notebook headless
+    "nbformat",
+    "nbclient",
+]
 
 [tool.setuptools]
 packages = []
