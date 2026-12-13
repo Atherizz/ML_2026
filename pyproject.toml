@@ -26,6 +26,9 @@ dependencies = [
     "chroma-hnswlib",
     # Framework deep learning (TensorFlow + Keras API) mulai JS13 (ANN) dan JS14 (CNN)
     "tensorflow",
+    # Ekstraksi fitur HOG dan web server Flask mulai JS15
+    "scikit-image",
+    "flask",
     "ipykernel",
 ]
 
